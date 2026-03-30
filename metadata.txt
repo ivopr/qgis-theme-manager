@@ -1,0 +1,26 @@
+[general]
+name=Theme Manager
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+description=Advanced map theme management for QGIS. Create, apply, rename, duplicate, export and import map themes with an intuitive dock widget interface.
+version=1.2.0
+author=ivopr
+email=ivopr@users.noreply.github.com
+
+about=A comprehensive map theme manager that extends QGIS built-in theme functionality. Features include: creating themes from current map state, applying themes with one click, renaming and duplicating themes, viewing theme layer details, and exporting/importing themes to/from JSON files for sharing between projects.
+
+tracker=https://github.com/ivopr/qgis-theme-manager/issues
+repository=https://github.com/ivopr/qgis-theme-manager
+
+tags=themes,map themes,visibility,styles,layer management
+
+homepage=https://github.com/ivopr/qgis-theme-manager
+category=Sketches
+icon=icon.svg
+
+experimental=False
+deprecated=False
+
+changelog=
+    1.1.0 - Added QGIS 4.0 (Qt6) support
+    1.0.0 - Initial release
